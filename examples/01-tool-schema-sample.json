@@ -1,0 +1,16 @@
+{
+  "name": "get_time",
+  "description": "Return current local time for a given timezone",
+  "inputSchema": {
+    "type": "object",
+    "properties": {
+      "timezone": {
+        "type": "string",
+        "description": "IANA timezone name, for example Asia/Shanghai"
+      }
+    },
+    "required": [
+      "timezone"
+    ]
+  }
+}
